@@ -1,5 +1,5 @@
 /* fallestate service worker · v1 · cache the showroom for offline */
-const CACHE = 'fallestate-v1';
+const CACHE = 'fallestate-v2';
 const CORE = [
   './',
   './index.html',
